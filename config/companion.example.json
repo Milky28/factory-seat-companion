@@ -42,6 +42,9 @@
     { "trackFolder": "Daytona_2026",     "sceneDescription": "DAYTONARC",                 "layoutFile": "layoutDaytona" },
     { "trackFolder": "LagunaSeca_2026",  "sceneDescription": "LAGUNASECA",                "layoutFile": "layoutLaguna" },
     { "trackFolder": "RoadAtlanta_2026", "sceneDescription": "ROADATLANTA",               "layoutFile": "layoutRoadAtlanta" },
-    { "trackFolder": "LongBeach_2026",   "sceneDescription": "LONGBEACH",                 "layoutFile": "layoutLongBeach" }
+    { "trackFolder": "LongBeach_2026",   "sceneDescription": "LONGBEACH",                 "layoutFile": "layoutLongBeach" },
+    { "trackFolder": "Indianapolis_2026", "sceneDescription": "INDIANAPOLIS_RC",         "layoutFile": "layoutIndianapolis_RC" },
+    { "trackFolder": "WatkinsGlen_2026", "sceneDescription": "WATKINSGLEN",               "layoutFile": "layoutWatkinsGlen" },
+    { "trackFolder": "WatkinsGlen_2026", "sceneDescription": "WATKINSGLEN_SHORT",         "layoutFile": "layoutWatkinsGlenShort" }
   ]
 }

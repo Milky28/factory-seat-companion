@@ -708,6 +708,8 @@ Test("Installed player config maps every Factory Seat layout exactly once", () =
         ["LagunaSeca_2026"] = ["layoutLaguna"],
         ["RoadAtlanta_2026"] = ["layoutRoadAtlanta"],
         ["LongBeach_2026"] = ["layoutLongBeach"],
+        ["Indianapolis_2026"] = ["layoutIndianapolis_RC"],
+        ["WatkinsGlen_2026"] = ["layoutWatkinsGlen", "layoutWatkinsGlenShort"],
     };
     var expected = catalog.SelectMany(t => t.Value.Select(l => $"{t.Key}/{l}")).OrderBy(x => x).ToArray();
     var mapped = player.LayoutMappings.Select(m => $"{m.TrackFolder}/{m.LayoutFile}").OrderBy(x => x).ToArray();
